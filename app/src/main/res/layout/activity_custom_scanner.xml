@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CustomScannerActivity"
+    tools:ignore="ExtraText">
+android:orientation="vertical"
+android:background="@android:color/black">
+
+<!-- Barra de herramientas -->
+<androidx.appcompat.widget.Toolbar
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="#4CAF50"
+    android:elevation="4dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Escáner de Código de Barras"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_gravity="center" />
+
+</androidx.appcompat.widget.Toolbar>
+
+<!-- Vista del escáner -->
+<com.journeyapps.barcodescanner.DecoratedBarcodeView
+    android:id="@+id/barcode_scanner"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1" />
+
+<!-- Botón de flash -->
+<Button
+    android:id="@+id/btn_flash"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="⚡ Encender Flash"
+    android:textColor="#FFFFFF"
+    android:background="#2196F3"
+    android:layout_margin="16dp"
+    android:padding="12dp" />
+
+<!-- Instrucciones -->
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Apunta la cámara al código de barras"
+    android:textColor="#FFFFFF"
+    android:textSize="14sp"
+    android:gravity="center"
+    android:padding="16dp" />
+
+</LinearLayout>

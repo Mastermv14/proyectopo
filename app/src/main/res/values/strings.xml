@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tienda de Abarrotes</string>
+    <string name="sistema_punto_venta">Sistema de Punto de Venta</string>
+    <string name="iniciar_sesion">Iniciar Sesión</string>
+    <string name="usuario">Usuario</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="olvide_mi_contrasena">Olvidé mi contraseña</string>
+    <string name="version">Versión 1.0</string>
+    <string name="logo_tienda">Logo de la tienda</string>
+</resources>
